@@ -1,0 +1,222 @@
+{
+ "note": "Structured programmes and admission rounds. Windows are the usual timing in recent years — always confirm the exact date on the official page before planning around it.",
+ "programs": [
+  {
+   "name": "ELLIS PhD Program",
+   "where": "Europe-wide (co-supervision across top EU labs)",
+   "window": "Call usually opens Oct, closes mid-Nov",
+   "link": "https://ellis.eu/phd-postdoc",
+   "why": "Single application reaches many top European ML labs; very competitive."
+  },
+  {
+   "name": "IMPRS-IS (Max Planck Tübingen/Stuttgart)",
+   "where": "Germany",
+   "window": "Usually closes early-mid Nov",
+   "link": "https://imprs.is.mpg.de/",
+   "why": "Fully funded E13 contracts; one of Europe's strongest ML graduate schools."
+  },
+  {
+   "name": "Max Planck ETH Center for Learning Systems (CLS)",
+   "where": "Germany + Switzerland",
+   "window": "Usually closes mid-Nov",
+   "link": "https://learning-systems.org/",
+   "why": "Joint supervision between MPI-IS and ETH Zurich."
+  },
+  {
+   "name": "ETH AI Center Doctoral Fellowships",
+   "where": "Switzerland",
+   "window": "Usually autumn (Oct–Nov)",
+   "link": "https://ai.ethz.ch/",
+   "why": "CHF 73,100+ year-1 salary, interdisciplinary AI."
+  },
+  {
+   "name": "EPFL EDIC doctoral school (Computer & Communication Sciences)",
+   "where": "Switzerland",
+   "window": "Two rounds a year: mid-Dec and mid-Apr",
+   "link": "https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/",
+   "why": "First-year fellowship lets you rotate between labs before choosing an advisor."
+  },
+  {
+   "name": "US CS / ML PhD programmes",
+   "where": "USA",
+   "window": "Deadlines mostly 1–15 Dec for the following Fall",
+   "link": "https://csrankings.org/",
+   "why": "Admission to a programme (not a position). Shortlist by advisor using CSRankings."
+  },
+  {
+   "name": "Mila (Montréal) supervision request",
+   "where": "Canada",
+   "window": "Every year 15 Oct – 1 Dec (supervision request via MyMila); university application in parallel",
+   "link": "https://mila.quebec/en/supervision-requests/",
+   "why": "One form to request supervision by many Mila professors."
+  },
+  {
+   "name": "University of Toronto CS (Vector Institute)",
+   "where": "Canada",
+   "window": "Usually 1 Dec",
+   "link": "https://web.cs.toronto.edu/graduate/phd",
+   "why": "Guaranteed funding package; international PhDs pay domestic tuition."
+  },
+  {
+   "name": "UKRI AI Centres for Doctoral Training",
+   "where": "United Kingdom",
+   "window": "Usually Dec – Feb (rolling until filled)",
+   "link": "https://www.ukri.org/apply-for-funding/studentships-and-doctoral-training/get-a-studentship-to-fund-your-doctorate/",
+   "why": "Cohort-based 4-year PhDs; check how many international places each CDT has."
+  },
+  {
+   "name": "University international PhD scholarships (UK)",
+   "where": "United Kingdom",
+   "window": "Mostly Nov – Feb for October start",
+   "link": "https://www.jobs.ac.uk/search/?keywords=international+phd+scholarship&jobTypeFacet%5B0%5D=phds",
+   "why": "Many UK universities have their own scholarships that cover international fees (e.g. President's/Vice-Chancellor's doctoral scholarships). These are the main way for Indian students to get a fully funded UK PhD."
+  },
+  {
+   "name": "DAAD Research Grants – Doctoral Programmes in Germany",
+   "where": "Germany",
+   "window": "DAAD India deadline has been around 21 Oct in recent years — confirm in the DAAD database",
+   "link": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "why": "Scholarship you bring to a German professor who agrees to supervise you. Lower than an E13 job salary, but it makes you very attractive to supervisors."
+  },
+  {
+   "name": "Marie Skłodowska-Curie Doctoral Networks (MSCA DN)",
+   "where": "All EU/associated countries",
+   "window": "Rolling — new networks recruit all year (search 'Doctoral Network' / 'DC' on EURAXESS)",
+   "link": "https://euraxess.ec.europa.eu/jobs/search",
+   "why": "Open to every nationality, generous EU-set living + mobility allowance; the only rule is you must not have lived in the host country >12 of the last 36 months."
+  },
+  {
+   "name": "WASP (Wallenberg AI) PhD positions",
+   "where": "Sweden",
+   "window": "Posted mostly Nov–Feb (and summer) via university Varbi pages",
+   "link": "https://wasp-sweden.org/",
+   "why": "Sweden's national AI programme funding hundreds of PhDs."
+  },
+  {
+   "name": "Australian RTP scholarship rounds",
+   "where": "Australia",
+   "window": "Main international rounds usually Aug–Oct for next-year start (some universities also Mar–May)",
+   "link": "https://www.griffith.edu.au/research-study/scholarships/au-gov-research-training-program",
+   "why": "Find a supervisor first; scholarship covers tuition + tax-free stipend."
+  },
+  {
+   "name": "MBZUAI PhD (Abu Dhabi)",
+   "where": "UAE",
+   "window": "Fall 2027 final deadline: 15 Dec 2026, 5 pm GST (portal opened Sep 2026)",
+   "link": "https://mbzuai.ac.ae/study/admission-process",
+   "why": "Full scholarship + AED 17,500/month for international PhDs; AI-only university. ⚠ Closes in under 2 weeks."
+  },
+  {
+   "name": "KAUST PhD / MS-PhD",
+   "where": "Saudi Arabia",
+   "window": "Fall 2027 round: early January 2027 (third-party sources say 3 Jan) — confirm on KAUST",
+   "link": "https://admissions.kaust.edu.sa/study/phd-degree",
+   "why": "Fellowship ($25–30k/yr + housing) comes automatically with admission."
+  },
+  {
+   "name": "ISTA PhD programme",
+   "where": "Austria",
+   "window": "Next deadline: 8 January 2027 (for September 2027 start)",
+   "link": "https://phd.pages.ista.ac.at/",
+   "why": "Accepts bachelor's graduates; lab rotations in year 1; salaried 14×/year."
+  },
+  {
+   "name": "NUS School of Computing PhD",
+   "where": "Singapore",
+   "window": "Two intakes a year (August and January) — check the current closing dates",
+   "link": "https://www.comp.nus.edu.sg/programmes/pg/phdcs/",
+   "why": "Select the NUS Research Scholarship in your application (S$3,000/month for internationals)."
+  },
+  {
+   "name": "A*STAR scholarships incl. SINGA",
+   "where": "Singapore",
+   "window": "SINGA has two rounds a year — check dates on A*STAR",
+   "link": "https://www.a-star.edu.sg/Scholarships",
+   "why": "Singapore International Graduate Award: PhD at NUS/NTU/SUTD/SMU with A*STAR research institutes."
+  },
+  {
+   "name": "Hong Kong PhD Fellowship Scheme (HKPFS)",
+   "where": "Hong Kong",
+   "window": "Opens 1 Sep, closes 1 Dec each year (2027/28 round has just closed — plan for Sep 2027)",
+   "link": "https://gradsch.hku.hk/hkpfs",
+   "why": "HK$28,700/month; apply via the RGC portal and to one university (HKU, HKUST, CUHK…)."
+  },
+  {
+   "name": "MEXT scholarship – embassy recommendation (India)",
+   "where": "Japan",
+   "window": "India: applications to the Embassy of Japan ~April–May (2027 round closed 15 May 2026)",
+   "link": "https://www.in.emb-japan.go.jp/education/Research_Student.html",
+   "why": "¥145,000/month doctoral + tuition + airfare. Contact a Japanese professor before applying."
+  },
+  {
+   "name": "Global Korea Scholarship (GKS) – graduate",
+   "where": "South Korea",
+   "window": "Graduate round usually opens Feb–Mar via the Korean embassy and universities",
+   "link": "https://www.studyinkorea.go.kr/",
+   "why": "Covers tuition, airfare, Korean language year and a monthly allowance."
+  },
+  {
+   "name": "KAIST international graduate admission",
+   "where": "South Korea",
+   "window": "Two rounds a year (Spring intake applications close ~1 Sep; Fall intake in spring)",
+   "link": "https://admission.kaist.ac.kr/intl-graduate/",
+   "why": "Choose the KAIST Scholarship when applying for full tuition + stipend."
+  },
+  {
+   "name": "Chinese Government Scholarship (CSC)",
+   "where": "China",
+   "window": "Usually Jan–Apr for September start",
+   "link": "https://www.campuschina.org/",
+   "why": "CNY 3,500/month doctoral + tuition + housing. Get a supervisor's acceptance letter first."
+  },
+  {
+   "name": "Taiwan International Graduate Program (TIGP) & Taiwan Scholarship",
+   "where": "Taiwan",
+   "window": "TIGP and university rounds usually autumn–spring; Taiwan Scholarship via TECC India (early in the year)",
+   "link": "https://tigp.sinica.edu.tw/",
+   "why": "TIGP = English-taught PhDs with Academia Sinica; Taiwan Scholarship NT$20,000/month."
+  },
+  {
+   "name": "Weizmann Institute – Feinberg Graduate School",
+   "where": "Israel",
+   "window": "Usually 1 Oct – 31 Mar",
+   "link": "https://www.weizmann.ac.il/feinberg/",
+   "why": "Every PhD student gets a monthly fellowship and tuition waiver."
+  },
+  {
+   "name": "Italian National PhD Programme in AI",
+   "where": "Italy",
+   "window": "Calls usually spring–summer each year",
+   "link": "https://www.phd-ai.it/",
+   "why": "Five university networks (health, security, society, industry, agrifood) with many funded AI seats."
+  },
+  {
+   "name": "Inria PhD offers",
+   "where": "France",
+   "window": "Rolling — new PhD posts all year, many in spring",
+   "link": "https://jobs.inria.fr/",
+   "why": "France's national computer-science institute; most AI PhD posts are in English."
+  },
+  {
+   "name": "Government of Ireland Postgraduate Scholarship (Research Ireland)",
+   "where": "Ireland",
+   "window": "Call usually opens in autumn; check the current call document",
+   "link": "https://www.researchireland.ie/funding/government-ireland-postgraduate/faq_goipg-2026",
+   "why": "€25,000/year + fees for 4 years; you apply with a supervisor."
+  },
+  {
+   "name": "FWO PhD fellowships (Flanders)",
+   "where": "Belgium",
+   "window": "Annual call — check FWO for the current deadline",
+   "link": "https://www.fwo.be/en/support-programmes/all-calls/phd/special-phd-fellowship",
+   "why": "Prestigious ≈ €2,700/month net fellowship at KU Leuven, Ghent, VUB, Antwerp, Hasselt."
+  },
+  {
+   "name": "University of Auckland Doctoral Scholarships",
+   "where": "New Zealand",
+   "window": "Several rounds a year; tick 'scholarship' on your PhD application",
+   "link": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/postgraduate-scholarships/doctoral-scholarships.html",
+   "why": "NZ$35,468/year stipend + fees (2026). International PhDs pay domestic fees in NZ."
+  }
+ ]
+}

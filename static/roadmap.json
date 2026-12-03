@@ -1,0 +1,76 @@
+{
+  "title": "Your road to a funded AI PhD abroad",
+  "target": "PhD start: autumn 2028",
+  "summary": "A weak B.Tech CGPA → turn it into: strong M.Tech (8.5+), a published paper, 2–3 strong reference letters and one funded internship abroad. Committees judge your latest and strongest evidence.",
+  "levers": [
+    {"icon": "📄", "title": "A research paper", "text": "Even a workshop paper at NeurIPS / CVPR / ACL / AAAI. The single biggest jump in your odds (~45 → ~80 in the calculator)."},
+    {"icon": "✉️", "title": "2–3 strong letters", "text": "From active researchers who supervised your work, ideally one from abroad."},
+    {"icon": "📈", "title": "M.Tech CGPA 8.5+", "text": "Shows the upward trend and turns your German grade from ≈2.8 into ≈1.75."},
+    {"icon": "✈️", "title": "A funded internship abroad", "text": "Gives you a letter, often a paper, and sometimes a direct PhD offer."}
+  ],
+  "urgent": [
+    {"id": "u-google", "title": "Google Student Researcher 2027 (India)", "deadline": "2026-12-04", "link": "https://www.google.com/about/careers/applications/jobs/results/125423735539671750-student-researcher-2027", "note": "Paid, open to master's students. Apply with your best ML project."},
+    {"id": "u-prof", "title": "Email a professor at your institute about a project", "deadline": "2026-12-15", "note": "Pick the faculty member who publishes most in your chosen area (check Google Scholar). Ask to start in semester 2."},
+    {"id": "u-eth", "title": "ETH Zurich Summer Research Fellowship", "deadline": "2026-12-16", "link": "https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html", "note": "Long shot with a low B.Tech CGPA. Apply only if your GitHub project is solid."},
+    {"id": "u-kaust", "title": "Apply to KAUST VSRP for summer 2027", "deadline": "2027-01-26", "link": "https://admissions.kaust.edu.sa/study/internships", "note": "Applications open all year; apply 4–6 months before you want to start. US$1,000/month + room + flights."}
+  ],
+  "phases": [
+    {"id": "p1", "name": "Winter break", "start": "2026-12-03", "end": "2027-01-26", "goal": "Choose your research direction and build proof of research",
+     "tasks": [
+       {"id": "t-area", "text": "Pick one narrow research area that needs little compute (LLM evaluation/reasoning, efficient fine-tuning, robustness, medical imaging on public data…)"},
+       {"id": "t-repro", "text": "Reproduce one recent paper in that area, with code + a short write-up on GitHub"},
+       {"id": "t-google", "text": "Apply: Google Student Researcher 2027 (closes 4 Dec)", "link": "https://www.google.com/about/careers/applications/jobs/results/125423735539671750-student-researcher-2027"},
+       {"id": "t-prof", "text": "Email the professor at your institute who publishes most in your area and ask to start a project in semester 2"},
+       {"id": "t-kaust", "text": "Apply to KAUST VSRP for summer 2027", "link": "https://admissions.kaust.edu.sa/study/internships"},
+       {"id": "t-mpi", "text": "Check the Max Planck CS internship round", "link": "https://cis.mpg.de/internships"},
+       {"id": "t-inria", "text": "Browse Inria internship offers and email 3–5 researchers", "link": "https://jobs.inria.fr/"},
+       {"id": "t-charpak", "text": "Watch for the Charpak scholarship call (usually Dec–Jan)", "link": "https://inde.campusfrance.org/node/96"}
+     ]},
+    {"id": "p2", "name": "Semester 2", "start": "2027-01-27", "end": "2027-05-31", "goal": "Grades up, first paper draft, English test done",
+     "tasks": [
+       {"id": "t-gpa2", "text": "Semester GPA of 9 or higher"},
+       {"id": "t-external", "text": "Ask the M.Tech coordinator whether the semester 3–4 dissertation can be done at an external lab (abroad)"},
+       {"id": "t-draft", "text": "Turn the project into a paper draft. Check upcoming deadlines on aideadlin.es", "link": "https://aideadlin.es/"},
+       {"id": "t-ielts", "text": "Take IELTS (7.0+) or TOEFL (100+) around March–April"},
+       {"id": "t-summer", "text": "Confirm a summer internship (abroad, or IISc / an IIT as a fallback)"},
+       {"id": "t-ref2", "text": "Build a second referee relationship (another professor or your internship host)"}
+     ]},
+    {"id": "p3", "name": "Summer 2027", "start": "2027-06-01", "end": "2027-07-31", "goal": "Funded internship → second project + strong letter",
+     "tasks": [
+       {"id": "t-intern", "text": "Do the internship (KAUST / Max Planck / Inria / OIST / IISc / IIT)"},
+       {"id": "t-submit1", "text": "Submit your first paper to a recognised workshop or conference"},
+       {"id": "t-lor", "text": "Ask your internship host for a reference letter before you leave"}
+     ]},
+    {"id": "p4", "name": "Semester 3", "start": "2027-08-01", "end": "2027-12-31", "goal": "Shortlist labs and apply to the December–January round",
+     "tasks": [
+       {"id": "t-shortlist", "text": "Shortlist 30–40 labs (professor, recent papers, why you fit)"},
+       {"id": "t-emails", "text": "Email professors in Germany, Finland, Korea, Australia and Canada (expect 50+ emails → 3–5 replies)"},
+       {"id": "t-sop", "text": "Write your statement of purpose. Address a weak B.Tech CGPA once, briefly: “B.Tech X → M.Tech 8.7 with paper Y”"},
+       {"id": "t-au", "text": "Australia/NZ scholarship rounds (usually Aug–Oct)"},
+       {"id": "t-ellis", "text": "ELLIS PhD and IMPRS-IS (usually November)", "link": "https://ellis.eu/phd-postdoc"},
+       {"id": "t-dec", "text": "Mila (1 Dec), HKPFS (1 Dec), 6–8 mid-ranked funded US programmes (Dec)"},
+       {"id": "t-mbz", "text": "MBZUAI (mid-Dec), KAUST and ISTA (early Jan)"}
+     ]},
+    {"id": "p5", "name": "Semester 4", "start": "2028-01-01", "end": "2028-06-30", "goal": "European positions + backups, finish the thesis",
+     "tasks": [
+       {"id": "t-eu", "text": "Apply to European positions (most hire Jan–Jul for autumn): Germany, Italy National PhD in AI, Spain, Finland, Norway, France"},
+       {"id": "t-gks", "text": "Global Korea Scholarship (Feb–Mar), CSC (Jan–Apr) if you're open to China"},
+       {"id": "t-predoc", "text": "Backup: Microsoft Research India Research Fellow and Google pre-doc applications", "link": "https://www.microsoft.com/en-us/research/academic-program/research-fellows-program-at-microsoft-research-india/"},
+       {"id": "t-thesis", "text": "Finish the dissertation and push it to a paper"}
+     ]},
+    {"id": "p6", "name": "PhD starts", "start": "2028-07-01", "end": "2028-12-31", "goal": "Autumn 2028: salaried PhD abroad",
+     "tasks": [
+       {"id": "t-visa", "text": "Visa, accommodation and relocation"},
+       {"id": "t-start", "text": "Start your PhD 🎉"}
+     ]}
+  ],
+  "shortcut": {"title": "The shortcut", "text": "Ask your institute whether your semester 3–4 dissertation can be done at an external lab. A thesis done at Max Planck, Inria or KAUST is the strongest single move you can make: paper + international letter + often a PhD offer from the same lab."},
+  "backups": [
+    {"title": "Plan B: pre-doc job", "text": "1–2 years as a Microsoft Research India Research Fellow, Google pre-doc, or a project associate at an IIT/IISc, then apply in 2029 with a much stronger profile."},
+    {"title": "Plan C: funded master's abroad", "text": "MBZUAI MSc (AED 15,500/month for international students) or the KAUST MS/PhD track, then continue to a PhD there."}
+  ],
+  "rules": {
+    "dont": ["Paid or predatory 'Scopus' publications. Committees recognise them and they hurt more than no paper", "Inflated reference letters or ghost-written research: these get checked"],
+    "do": ["Send many targeted professor emails (50+ for 3–5 replies)", "Apply to 25–35 places across 'Realistic', 'Reach' and 'Long shot' countries", "Mention a weak grade once, briefly, without excuses"]
+  }
+}

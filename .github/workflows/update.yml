@@ -1,0 +1,80 @@
+# Collects the latest AI PhD openings every day and publishes the site on GitHub Pages.
+name: Update PhD openings
+
+on:
+  schedule:
+    - cron: "30 1 * * *"     # every day at 01:30 UTC = 07:00 India time
+  workflow_dispatch:          # "Run workflow" button = refresh now
+  push:
+    branches: [main]
+
+concurrency:
+  group: phd-update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170      # the first EURAXESS scan is slow (it rate-limits), later runs are much faster
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Restore database from the previous run
+        uses: actions/cache/restore@v4
+        with:
+          path: phd.db
+          key: phd-db-${{ github.run_id }}
+          restore-keys: phd-db-
+
+      - name: Collect openings and build the encrypted site
+        env:
+          PYTHONIOENCODING: utf-8
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}   # set in Settings → Secrets and variables → Actions
+        run: python3 build_site.py
+
+      - name: Save database for the next run
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: phd.db
+          key: phd-db-${{ github.run_id }}
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  keepalive:
+    # GitHub switches off scheduled workflows in public repos after 60 days without activity.
+    # An empty commit every ~45 days keeps the daily update alive.
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Empty commit if the repo has been quiet for 45 days
+        run: |
+          last=$(git log -1 --format=%ct)
+          if [ $(( $(date +%s) - last )) -gt $(( 45 * 86400 )) ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit --allow-empty -m "keepalive: keep the daily update running"
+            git push
+          fi

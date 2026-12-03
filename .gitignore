@@ -1,0 +1,9 @@
+# local data & logs (the online copy keeps its database in the GitHub Actions cache)
+phd.db
+phd.db-journal
+refresh.lock
+refresh_log.txt
+update_log.txt
+site/
+__pycache__/
+*.pyc

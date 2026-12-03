@@ -1,0 +1,1061 @@
+{
+ "as_of": "2026-12-03",
+ "note": "Pay figures were checked on 3 Dec 2026 against official/university sources linked on each card. Ratings (1-5) are an editorial judgement for an Indian AI PhD applicant, not official statistics. Adjust the weights to match what matters to you.",
+ "countries": [
+  {
+   "code": "DE",
+   "name": "Germany",
+   "flag": "🇩🇪",
+   "pay": {
+    "label": "€3,094–4,759 gross / month",
+    "low": 37128,
+    "high": 57112,
+    "currency": "EUR",
+    "period": "year",
+    "detail": "Most PhD posts are paid jobs on the public TV-L / TVöD E13 scale. E13 step 1 = €4,759.37/month gross from 1 Apr 2026 (100%). Many posts are 65–75% contracts; AI/CS posts are often 100%. Max Planck & Helmholtz use the same E13 scale.",
+    "source": "https://www.dbb.de/fileadmin/user_upload/globale_elemente/pdfs/2026/Einkommensrunde_TV-L/Entgelttabellen_final/2_Entgelttabelle_TV-L_Anlage_B_Allgemeiner_Teil_April_2026_bis_Februar_2027.pdf"
+   },
+   "tuition": "No tuition at public universities for PhD students (small semester fee ~€150–400 incl. transport pass).",
+   "duration": "3–4 years (position-based, no coursework at most places)",
+   "entry": "Master's degree (or 4-year bachelor + strong research for some fast-track/graduate-school programmes).",
+   "post_study": "18-month job-seeker residence permit after graduation; EU Blue Card route; permanent residence possible after ~21–27 months on a Blue Card.",
+   "language": "English is fine for AI research; German helps for daily life.",
+   "hubs": [
+    "Max Planck Institute for Intelligent Systems (Tübingen/Stuttgart)",
+    "Tübingen AI Center / ELLIS",
+    "TU Munich",
+    "LMU Munich (MCML)",
+    "Saarland University & MPI-INF / DFKI",
+    "TU Darmstadt (hessian.AI)",
+    "KIT",
+    "Bonn (Lamarr Institute)"
+   ],
+   "how": "Apply directly to an advertised position (a professor hires you) or to structured graduate schools (IMPRS-IS, ELLIS).",
+   "ratings": {
+    "exposure": 4,
+    "pay": 4,
+    "environment": 4,
+    "career": 4,
+    "ease": 4
+   },
+   "why": "Huge number of funded positions, no tuition, salary is a real job contract with social security, and the largest Indian student/researcher community in continental Europe.",
+   "region": "Europe",
+   "mode": "positions"
+  },
+  {
+   "code": "NL",
+   "name": "Netherlands",
+   "flag": "🇳🇱",
+   "pay": {
+    "label": "€3,204–4,051 gross / month + 8% holiday + 8.3% year-end bonus",
+    "low": 44526,
+    "high": 56298,
+    "currency": "EUR",
+    "period": "year",
+    "detail": "One national salary scale (P0→P3) under the Dutch universities' CAO 2026–2027 for all 14 universities. Live postings (e.g. UvA) show exactly €3,204–4,051/month.",
+    "source": "https://www.uu.nl/en/organisation/phd-programmes/phd-in-utrecht/salary-and-labour-market"
+   },
+   "tuition": "None — PhD candidates are employees.",
+   "duration": "4 years",
+   "entry": "Master's degree (required almost everywhere).",
+   "post_study": "1-year 'orientation year' (zoekjaar) permit to find work; then highly-skilled migrant permit.",
+   "language": "Fully English research and daily life.",
+   "hubs": [
+    "University of Amsterdam (AMLab, ELLIS unit)",
+    "TU Delft",
+    "TU Eindhoven",
+    "Utrecht",
+    "Leiden",
+    "Radboud (Donders)",
+    "Groningen",
+    "Twente"
+   ],
+   "how": "Apply to advertised positions (AcademicTransfer). Each post typically gets many applicants; a tailored motivation letter matters a lot.",
+   "ratings": {
+    "exposure": 4,
+    "pay": 4,
+    "environment": 5,
+    "career": 4,
+    "ease": 3
+   },
+   "why": "Excellent pay and conditions, very international, English everywhere, strong ML groups (Amsterdam especially).",
+   "region": "Europe",
+   "mode": "positions"
+  },
+  {
+   "code": "CH",
+   "name": "Switzerland",
+   "flag": "🇨🇭",
+   "pay": {
+    "label": "ETH: CHF 53,500–73,100 / year (yr 1); EPFL has its own higher scale",
+    "low": 53500,
+    "high": 73100,
+    "currency": "CHF",
+    "period": "year",
+    "detail": "ETH Zurich sets fixed doctoral rates (rate 1 ≈ CHF 53,500 in year 1 from Jan 2026; CS/AI groups often pay higher rates). ETH AI Center fellowships: CHF 73,100 → 83,500. Cost of living is very high.",
+    "source": "https://www.epfl.ch/campus/services/human-resources/basic-starting-salary-of-doctoral-assistants-and-postdocs"
+   },
+   "tuition": "Small fees (~CHF 600–1,300/yr); salary covers it.",
+   "duration": "4–5 years",
+   "entry": "Master's degree (ETH/EPFL also run direct-doctorate tracks after a bachelor's).",
+   "post_study": "6 months to look for work after graduation; non-EU work permits are quota-limited.",
+   "language": "English for research; German/French in daily life.",
+   "hubs": [
+    "ETH Zurich (ETH AI Center, CLS with Max Planck)",
+    "EPFL (EDIC)",
+    "IDSIA Lugano",
+    "University of Zurich",
+    "Idiap (Martigny)"
+   ],
+   "how": "ETH: apply to a professor's position or ETH AI Center fellowship. EPFL: central EDIC doctoral school with fixed deadlines.",
+   "ratings": {
+    "exposure": 5,
+    "pay": 5,
+    "environment": 4,
+    "career": 4,
+    "ease": 2
+   },
+   "why": "World-top AI institutions and the best pay in Europe, but very competitive and expensive to live in.",
+   "region": "Europe",
+   "mode": "positions"
+  },
+  {
+   "code": "SE",
+   "name": "Sweden",
+   "flag": "🇸🇪",
+   "pay": {
+    "label": "≈ SEK 34,300 / month (step 1) rising each year",
+    "low": 411600,
+    "high": 480000,
+    "currency": "SEK",
+    "period": "year",
+    "detail": "Doctoral students are employees on a salary ladder. KTH step 1 = SEK 34,300/month from 1 Oct 2026, step 2 = 35,800. Other universities are similar.",
+    "source": "https://www.kth.se/en/sci/sci-arbetsmapp-dold/den-nya-doktorandstegen-1.1497793"
+   },
+   "tuition": "None for doctoral studies.",
+   "duration": "4 years of study (often 5 with 20% teaching)",
+   "entry": "By law: 240 higher-education credits incl. 60 at second (master's) level — in practice a master's degree.",
+   "post_study": "Residence permit to look for work after doctoral studies (check Migrationsverket for the current length and PR rules).",
+   "language": "English works everywhere.",
+   "hubs": [
+    "KTH",
+    "Chalmers",
+    "Linköping (WASP hub)",
+    "Lund",
+    "Uppsala",
+    "Umeå"
+   ],
+   "how": "Apply to advertised posts (Varbi). The national WASP programme funds hundreds of AI PhDs.",
+   "ratings": {
+    "exposure": 3,
+    "pay": 3,
+    "environment": 5,
+    "career": 3,
+    "ease": 3
+   },
+   "why": "Great work-life balance, salaried posts and the big WASP AI programme.",
+   "region": "Europe",
+   "mode": "positions"
+  },
+  {
+   "code": "DK",
+   "name": "Denmark",
+   "flag": "🇩🇰",
+   "pay": {
+    "label": "≈ DKK 31,800–38,500 / month (2026) + pension",
+    "low": 382000,
+    "high": 462000,
+    "currency": "DKK",
+    "period": "year",
+    "detail": "PhD fellows are salaried under the state collective agreement. Aarhus University's Aug 2026 table: ~DKK 31,845–38,459/month paid to the fellow; employer pension (~17–18%) comes on top. DTU quoted ≈ DKK 34,000 incl. pension (2024).",
+    "source": "https://phd.arts.au.dk/financing/salary-and-employment/"
+   },
+   "tuition": "None for salaried PhD fellows.",
+   "duration": "3 years (after master's)",
+   "entry": "Master's degree (5+3) — or 4+4 scheme after a bachelor's at some universities.",
+   "post_study": "Establishment Card lets PhD graduates stay up to 3 years to find work.",
+   "language": "English works.",
+   "hubs": [
+    "DTU Compute",
+    "University of Copenhagen (DIKU)",
+    "Pioneer Centre for AI (Copenhagen)",
+    "Aarhus",
+    "Aalborg"
+   ],
+   "how": "Advertised positions + Pioneer Centre/DIREC calls.",
+   "ratings": {
+    "exposure": 3,
+    "pay": 4,
+    "environment": 5,
+    "career": 3,
+    "ease": 3
+   },
+   "why": "High salary, short 3-year PhD, happy society, Pioneer Centre for AI is growing fast.",
+   "region": "Europe",
+   "mode": "positions"
+  },
+  {
+   "code": "NO",
+   "name": "Norway",
+   "flag": "🇳🇴",
+   "pay": {
+    "label": "NOK 550,800–580,000+ / year",
+    "low": 550800,
+    "high": 600000,
+    "currency": "NOK",
+    "period": "year",
+    "detail": "PhD candidates (code 1017) are state employees. 2026 postings show NOK 550,800 base; NTNU posts show NOK 580,000.",
+    "source": "https://ansatt.oslomet.no/documents/d/tilsatt/stipendiat-engelsk"
+   },
+   "tuition": "None.",
+   "duration": "3–4 years",
+   "entry": "Master's degree (strict).",
+   "post_study": "Up to 1 year job-seeker permit after graduation.",
+   "language": "English works; Norwegian helps long-term.",
+   "hubs": [
+    "NTNU (NorwAI)",
+    "University of Oslo (Integreat)",
+    "University of Bergen",
+    "UiT Tromsø (Visual Intelligence)",
+    "Simula"
+   ],
+   "how": "Advertised positions on Jobbnorge (also mirrored on EURAXESS).",
+   "ratings": {
+    "exposure": 2,
+    "pay": 4,
+    "environment": 5,
+    "career": 3,
+    "ease": 3
+   },
+   "why": "Very good pay and security; smaller AI scene than NL/DE/CH.",
+   "region": "Europe",
+   "mode": "positions"
+  },
+  {
+   "code": "FI",
+   "name": "Finland",
+   "flag": "🇫🇮",
+   "pay": {
+    "label": "≈ €2,500–2,900 gross / month",
+    "low": 30000,
+    "high": 34800,
+    "currency": "EUR",
+    "period": "year",
+    "detail": "Doctoral researchers are university employees; University of Helsinki postings show ~€2,500–2,800 start (+ performance part). MSCA Doctoral Network posts pay much more (~€4,700/month).",
+    "source": "https://www.helsinki.fi/en/research/doctoral-school/resdoc-project/employment-and-working-conditions"
+   },
+   "tuition": "None.",
+   "duration": "4 years",
+   "entry": "Master's degree.",
+   "post_study": "Residence permit to seek work for up to 2 years after graduation.",
+   "language": "English works.",
+   "hubs": [
+    "Aalto University",
+    "University of Helsinki",
+    "FCAI – Finnish Center for AI",
+    "Tampere",
+    "Oulu"
+   ],
+   "how": "FCAI and Aalto run joint calls; plus individual posts.",
+   "ratings": {
+    "exposure": 3,
+    "pay": 3,
+    "environment": 4,
+    "career": 3,
+    "ease": 4
+   },
+   "why": "Strong probabilistic-ML scene (FCAI), friendly to internationals, slightly less competition.",
+   "region": "Europe",
+   "mode": "positions"
+  },
+  {
+   "code": "GB",
+   "name": "United Kingdom",
+   "flag": "🇬🇧",
+   "pay": {
+    "label": "£21,805 / year tax-free minimum (2026/27); £23,805 London",
+    "low": 21805,
+    "high": 25000,
+    "currency": "GBP",
+    "period": "year",
+    "detail": "UKRI minimum stipend from 1 Oct 2026 (tax-free, students not employees). Some CDTs/industry studentships top this up. Watch out: many studentships fund only 'home' fees — filter for 'International Students'.",
+    "source": "https://www.ukri.org/apply-for-funding/studentships-and-doctoral-training/get-a-studentship-to-fund-your-doctorate/"
+   },
+   "tuition": "Covered only if the studentship covers international fees (£20k–30k+/yr otherwise).",
+   "duration": "3–4 years",
+   "entry": "1st-class/2:1 bachelor's (Indian CGPA ≈ 7.5–8+) and often a master's for AI.",
+   "post_study": "Graduate route: 3 years for PhD graduates (unchanged by the Jan 2027 cut to 18 months for others).",
+   "language": "English (IELTS/TOEFL usually needed).",
+   "hubs": [
+    "Oxford",
+    "Cambridge",
+    "UCL (Gatsby, DARK)",
+    "Imperial",
+    "Edinburgh",
+    "Google DeepMind (London)",
+    "Alan Turing Institute"
+   ],
+   "how": "Advertised studentships (jobs.ac.uk), Centres for Doctoral Training, and university-wide international doctoral scholarships. Check 'Funding for' carefully.",
+   "ratings": {
+    "exposure": 5,
+    "pay": 2,
+    "environment": 4,
+    "career": 4,
+    "ease": 3
+   },
+   "why": "World-class AI and London industry, 3-year PhD + 3-year visa; but funding for internationals is limited.",
+   "region": "Europe",
+   "mode": "positions"
+  },
+  {
+   "code": "US",
+   "name": "United States",
+   "flag": "🇺🇸",
+   "pay": {
+    "label": "≈ $30,000–55,000 / year + tuition waiver",
+    "low": 30000,
+    "high": 55000,
+    "currency": "USD",
+    "period": "year",
+    "detail": "PhD students are funded through research/teaching assistantships or fellowships, and tuition is waived. Typical figures: University of Maryland CS $30,800–33,100 (2025–26, 9.5 months); TCU CS $30,000–38,000 (2026–27); top private schools are higher (Stanford 2025–26: $14,087 per quarter). Summer funding varies.",
+    "source": "https://www.cs.umd.edu/node/25572"
+   },
+   "tuition": "Waived for funded PhD students.",
+   "duration": "5–6 years (includes coursework)",
+   "entry": "4-year bachelor's is enough (B.Tech/BE). Research experience + strong recommendation letters matter most.",
+   "post_study": "OPT 12 months + 24-month STEM extension; H-1B rules changed in 2025 — check current policy before deciding.",
+   "language": "English (TOEFL/IELTS often required).",
+   "hubs": [
+    "CMU",
+    "Stanford",
+    "MIT",
+    "UC Berkeley",
+    "UW",
+    "Princeton",
+    "Cornell",
+    "UIUC",
+    "Georgia Tech",
+    "UT Austin",
+    "UCSD",
+    "NYU"
+   ],
+   "how": "No 'positions' — you apply to a department's PhD programme (deadlines mostly 1–15 December) and are admitted with full funding.",
+   "ratings": {
+    "exposure": 5,
+    "pay": 4,
+    "environment": 3,
+    "career": 5,
+    "ease": 2
+   },
+   "why": "Highest research exposure and industry access (Big Tech labs), but top AI programmes admit only a few percent and visa policy is uncertain.",
+   "region": "North America",
+   "mode": "programme"
+  },
+  {
+   "code": "CA",
+   "name": "Canada",
+   "flag": "🇨🇦",
+   "pay": {
+    "label": "≈ CAD 40,000–48,000 / year funding package",
+    "low": 40174,
+    "high": 48122,
+    "currency": "CAD",
+    "period": "year",
+    "detail": "University of Toronto CS 2026–27: FAS minimum package CAD 40,174 + department top-up up to CAD 7,948. Packages usually include tuition. Mila/Montréal and Amii/Alberta packages differ.",
+    "source": "https://web.cs.toronto.edu/graduate/funding-and-tuition"
+   },
+   "tuition": "Usually covered in the package at research universities (UofT charges domestic fees to international PhD students).",
+   "duration": "4–5 years",
+   "entry": "Usually master's; direct-entry PhD after a strong bachelor's at some schools.",
+   "post_study": "Post-Graduation Work Permit up to 3 years; strong permanent-residence pathways for PhD graduates.",
+   "language": "English (French helps in Québec).",
+   "hubs": [
+    "Mila (Montréal)",
+    "Vector Institute / U of Toronto",
+    "Amii / U of Alberta",
+    "UBC",
+    "Waterloo",
+    "McGill"
+   ],
+   "how": "Apply to programmes; you usually need a supervisor willing to take you (email professors before deadlines ~Dec 1).",
+   "ratings": {
+    "exposure": 4,
+    "pay": 3,
+    "environment": 4,
+    "career": 5,
+    "ease": 3
+   },
+   "why": "Deep-learning pioneer hubs (Mila, Vector, Amii) and the clearest path to permanent residence.",
+   "region": "North America",
+   "mode": "programme"
+  },
+  {
+   "code": "AU",
+   "name": "Australia",
+   "flag": "🇦🇺",
+   "pay": {
+    "label": "AUD ≈ 35,500–42,800 / year tax-free (RTP 2026)",
+    "low": 35489,
+    "high": 42754,
+    "currency": "AUD",
+    "period": "year",
+    "detail": "Research Training Program stipend 2026 ranges by university (e.g. Griffith $35,656, QUT $37,010, ANU $39,069, Sydney $42,754). International students need a tuition scholarship too.",
+    "source": "https://www.griffith.edu.au/research-study/scholarships/au-gov-research-training-program"
+   },
+   "tuition": "Covered only with an RTP/university tuition scholarship.",
+   "duration": "3–4 years",
+   "entry": "Honours/master's by research — or a 4-year bachelor with research thesis/publications.",
+   "post_study": "Temporary Graduate visa (subclass 485) — PhD graduates get multi-year stay; Indian nationals have extra years under the Australia–India ECTA (confirm on immi.homeaffairs.gov.au).",
+   "language": "English (IELTS/TOEFL).",
+   "hubs": [
+    "University of Melbourne",
+    "UNSW",
+    "University of Sydney",
+    "Monash",
+    "ANU",
+    "Adelaide (AIML)",
+    "UTS",
+    "QUT"
+   ],
+   "how": "Find a supervisor first (email), then apply for admission + scholarship rounds (main rounds usually Aug–Oct for the next year; some rolling).",
+   "ratings": {
+    "exposure": 3,
+    "pay": 3,
+    "environment": 4,
+    "career": 4,
+    "ease": 4
+   },
+   "why": "Accepts 4-year bachelor's with research, good post-study visa for Indians, large Indian community.",
+   "region": "Oceania",
+   "mode": "programme"
+  },
+  {
+   "code": "FR",
+   "name": "France",
+   "flag": "🇫🇷",
+   "region": "Europe",
+   "mode": "positions",
+   "pay": {
+    "label": "≥ €2,300 gross / month (national minimum 2026)",
+    "low": 27600,
+    "high": 27600,
+    "currency": "EUR",
+    "period": "year",
+    "detail": "Doctoral contracts (contrat doctoral) have a legal minimum of €2,300 gross/month from 1 Jan 2026; teaching adds extra pay. Industrial CIFRE PhDs pay the same or more.",
+    "source": "https://www.enseignementsup-recherche.gouv.fr/fr/le-financement-doctoral-46472"
+   },
+   "tuition": "Small registration fee (~€400/yr).",
+   "duration": "3 years",
+   "entry": "Master's degree (required by law).",
+   "post_study": "12-month permit to look for work after graduating; 'Talent Passport – researcher' visa during the PhD.",
+   "language": "Many AI labs work in English; French is very useful for daily life.",
+   "hubs": [
+    "Inria (Paris, Grenoble, Saclay…)",
+    "PSL / ENS Paris",
+    "Université Paris-Saclay",
+    "PRAIRIE & MIAI AI institutes",
+    "Sorbonne (SCAI)",
+    "Meta FAIR & Google DeepMind Paris"
+   ],
+   "how": "Apply to advertised projects (Inria job site, EURAXESS, doctoral-school calls in spring).",
+   "ratings": {
+    "exposure": 4,
+    "pay": 2,
+    "environment": 4,
+    "career": 4,
+    "ease": 3
+   },
+   "why": "Paris is one of Europe's strongest AI hubs (Inria, ENS, FAIR), but pay is modest for the cost of living."
+  },
+  {
+   "code": "AT",
+   "name": "Austria",
+   "flag": "🇦🇹",
+   "region": "Europe",
+   "mode": "positions",
+   "pay": {
+    "label": "ISTA: €3,053–3,673 gross / month × 14 payments",
+    "low": 42742,
+    "high": 51422,
+    "currency": "EUR",
+    "period": "year",
+    "detail": "ISTA (Institute of Science and Technology Austria) 2026: €3,053 (bachelor's) – €3,673 (master's) gross per month, paid 14 times a year, rising after the qualifying exam. Universities (TU Wien, JKU Linz) also employ PhDs on salaried contracts.",
+    "source": "https://phd.pages.ista.ac.at/"
+   },
+   "tuition": "None at ISTA; small fees elsewhere.",
+   "duration": "4–5 years (ISTA); 3–4 elsewhere",
+   "entry": "ISTA accepts a bachelor's degree; universities usually need a master's.",
+   "post_study": "12-month job-seeker permit after graduation; Red-White-Red Card for skilled workers.",
+   "language": "English for research; German for daily life.",
+   "hubs": [
+    "ISTA (Klosterneuburg/Vienna)",
+    "TU Wien",
+    "JKU Linz (ELLIS unit, LSTM inventor's lab)",
+    "University of Vienna",
+    "TU Graz"
+   ],
+   "how": "ISTA: one central application with lab rotations in year 1 (deadline usually early January). Universities: advertised posts.",
+   "ratings": {
+    "exposure": 4,
+    "pay": 4,
+    "environment": 5,
+    "career": 3,
+    "ease": 3
+   },
+   "why": "ISTA is a world-class, very international institute that takes students straight after a bachelor's, with excellent pay."
+  },
+  {
+   "code": "BE",
+   "name": "Belgium",
+   "flag": "🇧🇪",
+   "region": "Europe",
+   "mode": "positions",
+   "pay": {
+    "label": "≈ €2,700 net / month (FWO / KU Leuven fellowships)",
+    "low": 32400,
+    "high": 33000,
+    "currency": "EUR",
+    "period": "year",
+    "detail": "Belgian PhD fellowships are paid net (tax-free scholarship status): FWO fellowship ≈ €2,700/month; KU Leuven 2027 calls quote at least €2,750 net/month.",
+    "source": "https://www.fwo.be/en/support-programmes/all-calls/phd/special-phd-fellowship"
+   },
+   "tuition": "Covered for funded PhDs.",
+   "duration": "4 years",
+   "entry": "Master's degree.",
+   "post_study": "12-month 'search year' permit after graduating to find work or start a business.",
+   "language": "English works in research; Dutch/French in daily life.",
+   "hubs": [
+    "KU Leuven",
+    "Ghent University",
+    "UCLouvain",
+    "VUB / ULB (Brussels)",
+    "imec",
+    "University of Antwerp"
+   ],
+   "how": "Apply to advertised positions (often via EURAXESS) or with a supervisor to FWO fellowship calls.",
+   "ratings": {
+    "exposure": 3,
+    "pay": 4,
+    "environment": 4,
+    "career": 3,
+    "ease": 3
+   },
+   "why": "High net pay and strong ML groups at KU Leuven and Ghent, central location in Europe."
+  },
+  {
+   "code": "IE",
+   "name": "Ireland",
+   "flag": "🇮🇪",
+   "region": "Europe",
+   "mode": "positions",
+   "pay": {
+    "label": "€25,000 / year stipend (tax-free) + fees",
+    "low": 25000,
+    "high": 25000,
+    "currency": "EUR",
+    "period": "year",
+    "detail": "Research Ireland raised its PhD stipend to €25,000/year from 1 Jan 2025; universities (Trinity, DCU) use the same €25,000 for 2026-27, for up to 4 years.",
+    "source": "https://www.dcu.ie/research/high-level-terms-conditions"
+   },
+   "tuition": "Covered for funded PhDs (check if international fees are included).",
+   "duration": "4 years",
+   "entry": "Bachelor's (first-class/2:1) or master's.",
+   "post_study": "Third Level Graduate Programme (Stamp 1G): 2 years to work after a PhD; Critical Skills permit route.",
+   "language": "English.",
+   "hubs": [
+    "Trinity College Dublin",
+    "University College Dublin",
+    "University of Galway",
+    "Research Ireland centres: Insight (data analytics), ADAPT (AI-driven digital content)",
+    "Big Tech EU headquarters in Dublin"
+   ],
+   "how": "Advertised studentships, research-centre calls and Government of Ireland Postgraduate Scholarships (autumn call).",
+   "ratings": {
+    "exposure": 3,
+    "pay": 3,
+    "environment": 4,
+    "career": 4,
+    "ease": 3
+   },
+   "why": "English-speaking EU country with Google/Meta/Microsoft EU HQs and a 2-year post-PhD stay."
+  },
+  {
+   "code": "IT",
+   "name": "Italy",
+   "flag": "🇮🇹",
+   "region": "Europe",
+   "mode": "positions",
+   "pay": {
+    "label": "≈ €18,400–19,000 gross / year (PhD scholarship 2026/27)",
+    "low": 18400,
+    "high": 19021,
+    "currency": "EUR",
+    "period": "year",
+    "detail": "PhD scholarships (borsa di dottorato) are set by each university, e.g. Milan 2026/27 €18,400, Brescia €18,433, Bergamo €19,021 gross per year (income-tax free; social-security share deducted). National floor €16,243.",
+    "source": "https://unimi.it/it/studiare/frequentare-un-corso-post-laurea/dottorati-di-ricerca-phd/borse-e-tasse/borse-di-dottorato"
+   },
+   "tuition": "Usually waived for scholarship holders.",
+   "duration": "3 years",
+   "entry": "Master's degree (laurea magistrale or equivalent).",
+   "post_study": "12-month permit to look for work after the PhD.",
+   "language": "English widely used in AI PhDs; Italian for daily life.",
+   "hubs": [
+    "Italian National PhD Programme in AI (5 university networks)",
+    "Politecnico di Milano",
+    "IIT Genoa",
+    "University of Bologna",
+    "Sapienza Rome",
+    "University of Pisa"
+   ],
+   "how": "Yearly university calls (bandi), usually spring–summer, plus the National PhD in AI.",
+   "ratings": {
+    "exposure": 3,
+    "pay": 2,
+    "environment": 4,
+    "career": 2,
+    "ease": 4
+   },
+   "why": "Easier entry and a dedicated National PhD in AI, but the lowest pay in Western Europe."
+  },
+  {
+   "code": "ES",
+   "name": "Spain",
+   "flag": "🇪🇸",
+   "region": "Europe",
+   "mode": "positions",
+   "pay": {
+    "label": "≈ €19,000 gross / year (yrs 1–2), rising in yrs 3–4",
+    "low": 19007,
+    "high": 25456,
+    "currency": "EUR",
+    "period": "year",
+    "detail": "Spanish predoctoral contracts (FPI/FPU) pay 56% of the reference salary in years 1–2 (≈ €19,007 gross/year in 2026–27), 60% in year 3 and 75% in year 4.",
+    "source": "https://www.uam.es/uam/investigacion/ofertas-empleo/fpu2026"
+   },
+   "tuition": "Covered for contract holders.",
+   "duration": "4 years",
+   "entry": "Master's degree (60 ECTS master's needed for doctoral admission).",
+   "post_study": "12-month job-search permit after graduation.",
+   "language": "English in AI labs; Spanish for daily life.",
+   "hubs": [
+    "Barcelona Supercomputing Center",
+    "Universitat Pompeu Fabra",
+    "Computer Vision Center (UAB)",
+    "ELLIS Alicante",
+    "Universidad Politécnica de Madrid",
+    "IIIA-CSIC"
+   ],
+   "how": "Advertised predoctoral contracts (FPI linked to projects) and centre calls; many appear on EURAXESS.",
+   "ratings": {
+    "exposure": 3,
+    "pay": 2,
+    "environment": 5,
+    "career": 2,
+    "ease": 4
+   },
+   "why": "Great quality of life and growing AI centres, but modest pay."
+  },
+  {
+   "code": "LU",
+   "name": "Luxembourg",
+   "flag": "🇱🇺",
+   "region": "Europe",
+   "mode": "positions",
+   "pay": {
+    "label": "€43,445 gross / year (University of Luxembourg)",
+    "low": 41976,
+    "high": 44531,
+    "currency": "EUR",
+    "period": "year",
+    "detail": "University of Luxembourg postings state 'The yearly gross salary for every Doctoral researcher at the UL is EUR 43,445 (full time)' (some posts €41,976–44,531).",
+    "source": "https://www.uni.lu/en/"
+   },
+   "tuition": "None.",
+   "duration": "3–4 years",
+   "entry": "Master's degree.",
+   "post_study": "Job-search permit after graduation; EU Blue Card route.",
+   "language": "English in research; French/German/Luxembourgish locally.",
+   "hubs": [
+    "University of Luxembourg – SnT (security & AI)",
+    "Luxembourg Institute of Science and Technology",
+    "MeluXina supercomputer"
+   ],
+   "how": "Advertised positions (uni.lu careers, EURAXESS).",
+   "ratings": {
+    "exposure": 2,
+    "pay": 5,
+    "environment": 4,
+    "career": 3,
+    "ease": 3
+   },
+   "why": "One of the best PhD salaries in Europe, small but well-funded research scene."
+  },
+  {
+   "code": "SG",
+   "name": "Singapore",
+   "flag": "🇸🇬",
+   "region": "Asia",
+   "mode": "programme",
+   "pay": {
+    "label": "S$3,000 / month (NUS international rate) + tuition",
+    "low": 36000,
+    "high": 46800,
+    "currency": "SGD",
+    "period": "year",
+    "detail": "NUS Research Scholarship from 1 Jan 2026: S$3,000/month for international PhD students (S$3,800 citizens). President's Graduate Fellowship pays S$3,900/month. Tuition covered.",
+    "source": "https://nusgs.nus.edu.sg/scholarships/nus-research-scholarship"
+   },
+   "tuition": "Covered by the scholarship.",
+   "duration": "4–5 years",
+   "entry": "Good bachelor's with honours (direct PhD possible) or master's.",
+   "post_study": "Employment Pass route after graduating (salary thresholds apply); no automatic post-study visa.",
+   "language": "English.",
+   "hubs": [
+    "NUS (School of Computing)",
+    "NTU (CCDS, S-Lab)",
+    "A*STAR (I²R, CFAR)",
+    "SMU",
+    "SUTD"
+   ],
+   "how": "Apply to university PhD programmes (two intakes a year) and select the research scholarship; A*STAR's SINGA award is another route.",
+   "ratings": {
+    "exposure": 5,
+    "pay": 3,
+    "environment": 4,
+    "career": 4,
+    "ease": 3
+   },
+   "why": "NUS and NTU are among the top AI universities in the world, English-speaking, 5 hours from India; high cost of living."
+  },
+  {
+   "code": "HK",
+   "name": "Hong Kong",
+   "flag": "🇭🇰",
+   "region": "Asia",
+   "mode": "programme",
+   "pay": {
+    "label": "HK$28,700 / month (HKPFS 2027/28) + travel allowance",
+    "low": 344400,
+    "high": 344400,
+    "currency": "HKD",
+    "period": "year",
+    "detail": "Hong Kong PhD Fellowship Scheme: HK$28,700/month plus HK$14,400/year conference travel, for 3 years. Universities also offer their own (lower) postgraduate studentships.",
+    "source": "https://gradsch.hku.hk/hkpfs"
+   },
+   "tuition": "Covered with HKPFS / studentship.",
+   "duration": "3–4 years",
+   "entry": "Bachelor's (strong) or master's; HKPFS is very selective (≈400 awards).",
+   "post_study": "IANG visa: stay 2 years after graduating to work without a job offer at first.",
+   "language": "English for study and research.",
+   "hubs": [
+    "HKUST",
+    "HKU",
+    "CUHK",
+    "PolyU",
+    "CityU"
+   ],
+   "how": "HKPFS: RGC portal opens 1 Sep, closes 1 Dec each year. Non-HKPFS admissions run through the year.",
+   "ratings": {
+    "exposure": 4,
+    "pay": 4,
+    "environment": 3,
+    "career": 3,
+    "ease": 3
+   },
+   "why": "High-impact AI groups (CV, NLP) with HKPFS pay among the best in Asia."
+  },
+  {
+   "code": "JP",
+   "name": "Japan",
+   "flag": "🇯🇵",
+   "region": "Asia",
+   "mode": "programme",
+   "pay": {
+    "label": "¥145,000 / month (MEXT doctoral scholarship) + tuition",
+    "low": 1740000,
+    "high": 1740000,
+    "currency": "JPY",
+    "period": "year",
+    "detail": "Japanese Government (MEXT) scholarship: ¥145,000/month for doctoral students, tuition and airfare covered. Some universities and JST programmes pay similar amounts.",
+    "source": "https://www.in.emb-japan.go.jp/education/Research_Student.html"
+   },
+   "tuition": "Covered by MEXT.",
+   "duration": "3 years (after master's)",
+   "entry": "Master's for a doctoral course (or enter as a research student first).",
+   "post_study": "Can change to a work visa; 'designated activities' visa to job-hunt after graduating.",
+   "language": "English-taught programmes exist; Japanese helps a lot outside the lab.",
+   "hubs": [
+    "University of Tokyo",
+    "RIKEN AIP",
+    "Kyoto University",
+    "Tokyo Tech (Science Tokyo)",
+    "Osaka University",
+    "OIST"
+   ],
+   "how": "MEXT embassy route (India: apply to the Embassy of Japan ~April–May each year) or university recommendation route; contact a professor first.",
+   "ratings": {
+    "exposure": 3,
+    "pay": 2,
+    "environment": 4,
+    "career": 3,
+    "ease": 3
+   },
+   "why": "Safe, well-equipped labs and strong robotics; pay is modest and language matters for careers."
+  },
+  {
+   "code": "KR",
+   "name": "South Korea",
+   "flag": "🇰🇷",
+   "region": "Asia",
+   "mode": "programme",
+   "pay": {
+    "label": "≈ ₩1.0–1.4 million / month (GKS) + tuition",
+    "low": 12000000,
+    "high": 16560000,
+    "currency": "KRW",
+    "period": "year",
+    "detail": "Global Korea Scholarship (GKS) pays a monthly allowance (2026 degree-year rate reported ≈ ₩16.56 million/year) plus tuition; check the 2027 guidelines. KAIST/SNU students also get tuition waivers and stipends from their advisor's grants.",
+    "source": "https://www.studyinkorea.go.kr/"
+   },
+   "tuition": "Covered by GKS / university scholarship.",
+   "duration": "4–5 years (or integrated MS-PhD)",
+   "entry": "Master's for PhD; integrated MS-PhD possible after a bachelor's.",
+   "post_study": "D-10 job-seeker visa after graduating; points-based residency routes.",
+   "language": "English in top STEM schools; Korean helps.",
+   "hubs": [
+    "KAIST",
+    "Seoul National University",
+    "POSTECH",
+    "Korea University",
+    "Yonsei",
+    "UNIST"
+   ],
+   "how": "KAIST/SNU direct admission (two rounds a year) or GKS via the Indian embassy (graduate round usually opens Feb–Mar).",
+   "ratings": {
+    "exposure": 3,
+    "pay": 2,
+    "environment": 3,
+    "career": 3,
+    "ease": 4
+   },
+   "why": "Excellent labs and hardware/robotics industry (Samsung, LG, Naver); easier admission than Singapore/HK."
+  },
+  {
+   "code": "CN",
+   "name": "China",
+   "flag": "🇨🇳",
+   "region": "Asia",
+   "mode": "programme",
+   "pay": {
+    "label": "CNY 3,500 / month (CSC doctoral) + tuition & housing",
+    "low": 42000,
+    "high": 42000,
+    "currency": "CNY",
+    "period": "year",
+    "detail": "Chinese Government Scholarship (CSC): CNY 3,500/month for doctoral students, plus tuition, campus housing and medical insurance.",
+    "source": "https://www.campuschina.org/"
+   },
+   "tuition": "Covered by CSC.",
+   "duration": "3–4 years",
+   "entry": "Master's degree, age under 40.",
+   "post_study": "Work visas after graduation are hard to get for foreigners.",
+   "language": "English-taught PhDs exist; Chinese is important.",
+   "hubs": [
+    "Tsinghua",
+    "Peking University",
+    "Shanghai Jiao Tong",
+    "Zhejiang University",
+    "USTC",
+    "Shanghai AI Lab"
+   ],
+   "how": "CSC scholarship (applications usually Jan–Apr) via university or embassy; contact a supervisor first.",
+   "ratings": {
+    "exposure": 4,
+    "pay": 2,
+    "environment": 2,
+    "career": 2,
+    "ease": 3
+   },
+   "why": "Huge AI research output, but limited internet access, visa uncertainty for Indians, and hard to stay after the PhD."
+  },
+  {
+   "code": "TW",
+   "name": "Taiwan",
+   "flag": "🇹🇼",
+   "region": "Asia",
+   "mode": "programme",
+   "pay": {
+    "label": "NT$20,000–25,000 / month (Taiwan / MOE Elite Scholarship)",
+    "low": 240000,
+    "high": 300000,
+    "currency": "TWD",
+    "period": "year",
+    "detail": "Taiwan Scholarship 2026: NT$20,000/month for PhD students (up to 4 years) plus tuition; MOE Elite Scholarship NT$25,000/month; NTU's top doctoral scholarship NT$40,000/month.",
+    "source": "https://www.roc-taiwan.org/uploads/sites/109/2026/01/2026_Taiwan_Scholarship_Program_Guidelines.pdf"
+   },
+   "tuition": "Covered by the scholarship.",
+   "duration": "3–5 years",
+   "entry": "Master's (or strong bachelor's for some programmes).",
+   "post_study": "Can stay to job-hunt; Employment Gold Card for skilled professionals.",
+   "language": "English-taught programmes (TIGP, NTU); Mandarin helps.",
+   "hubs": [
+    "National Taiwan University",
+    "Academia Sinica (TIGP)",
+    "NTHU",
+    "NYCU",
+    "TSMC & semiconductor industry"
+   ],
+   "how": "Taiwan Scholarship via the Taipei Economic & Cultural Center in India, or TIGP / university admissions.",
+   "ratings": {
+    "exposure": 2,
+    "pay": 2,
+    "environment": 4,
+    "career": 2,
+    "ease": 4
+   },
+   "why": "Accessible, safe and close to the world's chip industry; lower stipends."
+  },
+  {
+   "code": "AE",
+   "name": "UAE (MBZUAI)",
+   "flag": "🇦🇪",
+   "region": "Middle East",
+   "mode": "programme",
+   "pay": {
+    "label": "AED 17,500 / month (international PhD) + tuition",
+    "low": 210000,
+    "high": 210000,
+    "currency": "AED",
+    "period": "year",
+    "detail": "MBZUAI's official rate table: AED 17,500/month for international PhD students (tax-free), full tuition, health insurance and annual flight; the table also lists a monthly AED 7,500 deduction (check what it covers).",
+    "source": "https://mbzuai.ac.ae/study/admission-process"
+   },
+   "tuition": "Covered (full scholarship).",
+   "duration": "4 years",
+   "entry": "Bachelor's or master's in CS/AI/related field; strong maths and research.",
+   "post_study": "Employers can sponsor work visas; Golden Visa for top talent.",
+   "language": "English.",
+   "hubs": [
+    "MBZUAI (Abu Dhabi) — the world's first AI-only research university",
+    "Technology Innovation Institute (Falcon LLMs)",
+    "G42"
+   ],
+   "how": "One central application. For Fall 2027 the final deadline is 15 Dec 2026.",
+   "ratings": {
+    "exposure": 3,
+    "pay": 4,
+    "environment": 3,
+    "career": 3,
+    "ease": 3
+   },
+   "why": "An AI-only university with fast-rising research output, tax-free pay, 3 hours from India."
+  },
+  {
+   "code": "SA",
+   "name": "Saudi Arabia (KAUST)",
+   "flag": "🇸🇦",
+   "region": "Middle East",
+   "mode": "programme",
+   "pay": {
+    "label": "$25,000–30,000 / year + free housing (KAUST Fellowship)",
+    "low": 25000,
+    "high": 30000,
+    "currency": "USD",
+    "period": "year",
+    "detail": "KAUST Fellowship: about $25,000–30,000/year living allowance (tax-free), full tuition, campus housing, medical cover and relocation.",
+    "source": "https://admissions.kaust.edu.sa/study/phd-degree"
+   },
+   "tuition": "Covered.",
+   "duration": "4–5 years (MS/PhD or direct PhD)",
+   "entry": "Bachelor's (MS/PhD track) or master's.",
+   "post_study": "Work visa needs an employer; little route to permanent residence.",
+   "language": "English on campus.",
+   "hubs": [
+    "KAUST (AI Initiative, Visual Computing Center)",
+    "SDAIA"
+   ],
+   "how": "Apply to KAUST (fellowship is automatic with admission); Fall intake deadline usually early January.",
+   "ratings": {
+    "exposure": 3,
+    "pay": 4,
+    "environment": 2,
+    "career": 3,
+    "ease": 3
+   },
+   "why": "Very well-funded labs and top hardware, but an isolated campus and a socially restrictive country."
+  },
+  {
+   "code": "IL",
+   "name": "Israel",
+   "flag": "🇮🇱",
+   "region": "Middle East",
+   "mode": "programme",
+   "pay": {
+    "label": "Monthly fellowship + tuition waiver (Technion PhD ≈ NIS 7,000–9,000)",
+    "low": 84000,
+    "high": 108000,
+    "currency": "ILS",
+    "period": "year",
+    "detail": "Weizmann gives every full-time PhD student a monthly fellowship for 4.5 years with a tuition waiver; Technion quotes NIS 7,000–9,000/month for PhD (one faculty's figure). Check the current amount with each institute.",
+    "source": "https://www.weizmann.ac.il/wsos/fellowship-aid/phd-students"
+   },
+   "tuition": "Waived.",
+   "duration": "4–5 years",
+   "entry": "Master's (direct PhD tracks exist at Weizmann/Technion).",
+   "post_study": "No standard post-study visa; employer-sponsored work permits.",
+   "language": "English in research; Hebrew in daily life.",
+   "hubs": [
+    "Weizmann Institute",
+    "Technion",
+    "Hebrew University",
+    "Tel Aviv University",
+    "Bar-Ilan"
+   ],
+   "how": "Weizmann Feinberg Graduate School applications usually Oct–Mar; others via a supervisor.",
+   "ratings": {
+    "exposure": 4,
+    "pay": 3,
+    "environment": 2,
+    "career": 3,
+    "ease": 3
+   },
+   "why": "World-class ML theory and CV groups; consider the current security situation carefully."
+  },
+  {
+   "code": "NZ",
+   "name": "New Zealand",
+   "flag": "🇳🇿",
+   "region": "Oceania",
+   "mode": "programme",
+   "pay": {
+    "label": "NZ$35,468 / year tax-free (UoA Doctoral Scholarship 2026) + fees",
+    "low": 35468,
+    "high": 35468,
+    "currency": "NZD",
+    "period": "year",
+    "detail": "University of Auckland Doctoral Scholarship 2026: NZ$35,468/year stipend + tuition + health insurance, up to 42 months. International PhD students pay domestic fees in NZ.",
+    "source": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/postgraduate-scholarships/doctoral-scholarships.html"
+   },
+   "tuition": "International PhDs pay domestic-level fees; scholarships cover them.",
+   "duration": "3–3.5 years",
+   "entry": "Master's or 4-year bachelor's with honours / research thesis.",
+   "post_study": "Post-study work visa up to 3 years.",
+   "language": "English.",
+   "hubs": [
+    "University of Auckland",
+    "University of Otago",
+    "Victoria University of Wellington",
+    "University of Canterbury"
+   ],
+   "how": "Find a supervisor, apply for admission and tick the scholarship (several rounds a year).",
+   "ratings": {
+    "exposure": 2,
+    "pay": 3,
+    "environment": 5,
+    "career": 3,
+    "ease": 4
+   },
+   "why": "Beautiful, calm country with friendly rules for international PhDs; smaller AI scene."
+  }
+ ]
+}

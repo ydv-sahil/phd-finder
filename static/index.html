@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PhD Finder · AI PhDs abroad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  // set theme before first paint (saved choice, else the system setting)
+  (function () { try { var t = localStorage.getItem("phd_theme"); if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"; document.documentElement.dataset.theme = t; } catch (e) {} })();
+</script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<header class="hero">
+  <div class="hero-top">
+    <div class="brand"><div class="logo">◆</div> PhD Finder <span class="muted" style="font-weight:500">· AI / ML</span></div>
+    <div class="hero-actions">
+      <div class="status" id="status"><span class="dot"></span><span id="statusText">Loading…</span></div>
+      <button class="icon-btn" id="themeBtn" title="Switch light / dark">◐</button>
+      <button class="icon-btn" id="lockBtn" title="Lock (forget the password on this device)" hidden>🔒</button>
+      <button id="refreshBtn" class="btn">↻ Refresh now</button>
+    </div>
+  </div>
+  <h1>Your AI PhD <span class="grad-text">abroad</span>,<br>found and planned for you.</h1>
+  <p class="lead">Live openings from official portals, pay converted to ₹, and personal advice beside every posting, based on your profile and your roadmap to an autumn 2028 start.</p>
+  <div class="stats">
+    <div class="stat reveal" style="--i:0"><b id="statPhd">0</b><span>open AI PhD positions</span></div>
+    <div class="stat reveal" style="--i:1"><b id="statCountries">0</b><span>countries in your guide</span></div>
+    <div class="stat reveal" style="--i:2"><b id="statIntern">0</b><span>internships &amp; pre-docs for you</span></div>
+    <div class="stat hot reveal" style="--i:3"><b id="statNext">0</b><span id="statNextLabel">days to your next deadline</span></div>
+  </div>
+  <div class="bar" id="bar" hidden><div id="barFill"></div></div>
+</header>
+
+<div class="tabs-wrap">
+  <nav class="tabs" id="tabs" role="tablist">
+    <span class="tab-ink" id="tabInk"></span>
+    <button class="tab active" data-tab="openings">🎓 Openings <span class="pill" id="countPill">0</span></button>
+    <button class="tab" data-tab="roadmap">🚀 My roadmap <span class="pill" id="roadPill">0%</span></button>
+    <button class="tab" data-tab="intern">🧪 Internships &amp; pre-docs <span class="pill" id="internPill">0</span></button>
+    <button class="tab" data-tab="countries">🌍 Where to go</button>
+    <button class="tab" data-tab="chances">🎯 My chances</button>
+    <button class="tab" data-tab="programs">🗓️ Deadlines</button>
+    <button class="tab" data-tab="tracker">⭐ Tracker <span class="pill" id="trackPill">0</span></button>
+  </nav>
+</div>
+
+<main>
+  <!-- OPENINGS -->
+  <section id="tab-openings" class="panel active">
+    <div class="filters glass">
+      <input id="q" type="search" placeholder="🔎  Search title, university, topic, professor…" autocomplete="off">
+      <select id="country"><option value="">All countries</option></select>
+      <select id="deadline">
+        <option value="">Any deadline</option>
+        <option value="14">Closing in 14 days</option>
+        <option value="30">Within 30 days</option>
+        <option value="60">Within 60 days</option>
+        <option value="90">Within 90 days</option>
+        <option value="later">More than 30 days away</option>
+      </select>
+      <select id="sort">
+        <option value="fit">Sort: best fit for you</option>
+        <option value="deadline">Sort: deadline (soonest)</option>
+        <option value="new">Sort: newest first</option>
+        <option value="ai">Sort: strongest AI focus</option>
+        <option value="pay">Sort: highest pay</option>
+      </select>
+    </div>
+    <div class="checks">
+      <label><input type="checkbox" id="coreOnly"> Core AI/ML research only</label>
+      <label><input type="checkbox" id="intlOnly" checked> Open to international applicants</label>
+      <label><input type="checkbox" id="payOnly"> Pay stated in posting</label>
+      <label><input type="checkbox" id="noMasters"> Master's not mentioned as required</label>
+      <label><input type="checkbox" id="showExpired"> Show closed</label>
+    </div>
+    <div class="tagbar" id="tagbar"></div>
+    <div class="resultinfo" id="resultInfo"></div>
+    <div id="list" class="list"></div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section id="tab-roadmap" class="panel">
+    <div id="roadmap"></div>
+  </section>
+
+  <!-- INTERNSHIPS -->
+  <section id="tab-intern" class="panel">
+    <div class="explain glass">
+      <h2>🧪 Research internships &amp; pre-doc jobs</h2>
+      <p>A funded research internship during your M.Tech, or a 1–2 year pre-doc job after it, is the fastest way to get a paper and strong reference letters. Those two things matter most for PhD admission.</p>
+      <p class="fine" id="internNote"></p>
+      <div class="tagbar" id="internBar"></div>
+    </div>
+    <div id="internList" class="plist"></div>
+    <div class="section-head" style="margin-top:26px">
+      <div><h2>Live research-assistant, pre-doc &amp; internship posts <span class="pill" id="liveInternPill">0</span></h2>
+      <p>Collected automatically from EURAXESS (all of Europe), using the same AI filter as the PhD openings.</p></div>
+    </div>
+    <div id="liveInternList" class="list"></div>
+  </section>
+
+  <!-- COUNTRIES -->
+  <section id="tab-countries" class="panel">
+    <div class="explain glass">
+      <h2>🌍 Where should you go?</h2>
+      <p>Move the sliders to match what matters to you. Countries re-rank instantly. Pay is converted to ₹ at today's ECB rate. Living costs differ a lot: Switzerland, Singapore and London are expensive; Finland, Spain and Taiwan are cheaper.</p>
+      <div class="weights" id="weights"></div>
+      <div class="tagbar" id="regionBar" style="margin-top:14px"></div>
+      <p class="fine" id="countryNote"></p>
+    </div>
+    <div id="countryList" class="clist"></div>
+  </section>
+
+  <!-- CHANCES -->
+  <section id="tab-chances" class="panel">
+    <div class="explain glass">
+      <h2>🎯 Where do I have the best chance?</h2>
+      <p>Fill in your profile once: it's saved in this browser only and never uploaded. Update your M.Tech CGPA, papers and research as they improve: the scores here <b>and the "For you" panel on every posting</b> update instantly. Each of the 29 options (28 countries, with the USA split into top-20 and other programmes) gets a competitiveness fit score. <b>It's a rough guide, not a probability.</b></p>
+    </div>
+    <form id="profile" class="profile glass">
+      <label>Highest degree (completed or by PhD start)
+        <select name="degree">
+          <option value="bsc3">3-year bachelor's (B.Sc / BCA)</option>
+          <option value="btech">4-year bachelor's (B.Tech / B.E.)</option>
+          <option value="masters" selected>Master's (M.Tech / M.Sc / M.S. / MCA)</option>
+          <option value="mres">Master's with research thesis / MS by research</option>
+        </select></label>
+      <label>Bachelor's CGPA (out of 10)
+        <input name="cgpa" type="number" min="4" max="10" step="0.01" value="7.5"></label>
+      <label>Master's CGPA so far (0 if none yet)
+        <input name="mcgpa" type="number" min="0" max="10" step="0.01" value="0"></label>
+      <label>M.Tech finishes (month)
+        <input name="mend" type="month" value="2028-06"></label>
+      <label>Institute of your latest degree
+        <select name="tier">
+          <option value="t1">IIT / IISc / IIIT-H / ISI / CMI</option>
+          <option value="t2" selected>NIT / BITS / IIIT / top state or private university</option>
+          <option value="t3">Other university or college</option>
+        </select></label>
+      <label>Best publication
+        <select name="pubs">
+          <option value="0" selected>None yet</option>
+          <option value="1">Preprint (arXiv) / workshop paper</option>
+          <option value="2">Conference or journal paper</option>
+          <option value="3">Top venue (NeurIPS, ICML, ICLR, CVPR, ACL, AAAI…)</option>
+          <option value="4">Several top-venue papers</option>
+        </select></label>
+      <label>Research experience (months)
+        <input name="research" type="number" min="0" max="120" value="3"></label>
+      <label>Strong recommendation letters
+        <select name="lors"><option value="0">0</option><option value="1" selected>1</option><option value="2">2</option><option value="3">3+</option></select></label>
+      <label>English test
+        <select name="english"><option value="no" selected>Not yet</option><option value="ok">IELTS ≥ 7 / TOEFL ≥ 100</option></select></label>
+      <label>ML industry experience (months)
+        <input name="industry" type="number" min="0" max="120" value="0"></label>
+    </form>
+    <div id="chanceOut"></div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section id="tab-programs" class="panel">
+    <div class="explain glass">
+      <h2>🗓️ Programmes &amp; yearly deadlines</h2>
+      <p id="progNote"></p>
+    </div>
+    <div id="progList" class="plist"></div>
+  </section>
+
+  <!-- TRACKER -->
+  <section id="tab-tracker" class="panel">
+    <div class="explain glass">
+      <h2>⭐ My saved positions</h2>
+      <p>Star any opening to save it here and track its status. Saved in this browser only.</p>
+    </div>
+    <div id="trackList" class="list"></div>
+  </section>
+</main>
+
+<div class="lock" id="lock" hidden>
+  <form class="lock-card glass" id="lockForm" autocomplete="on">
+    <div class="logo lock-logo">◆</div>
+    <h2>PhD Finder is locked</h2>
+    <p class="muted">Enter your password. Your data is decrypted inside this browser; the password is never sent anywhere.</p>
+    <input type="password" id="pw" placeholder="Password" autocomplete="current-password" required>
+    <label class="remember"><input type="checkbox" id="pwRemember" checked> Remember on this device</label>
+    <button class="btn" type="submit">🔓 Unlock</button>
+    <p class="lock-err" id="lockErr" role="alert"></p>
+  </form>
+</div>
+<div class="toast" id="toast"></div>
+
+<footer>
+  Data: <a href="https://www.jobs.ac.uk" target="_blank" rel="noopener">jobs.ac.uk</a> ·
+  <a href="https://euraxess.ec.europa.eu" target="_blank" rel="noopener">EURAXESS (European Commission)</a> ·
+  <a href="https://www.academictransfer.com" target="_blank" rel="noopener">AcademicTransfer</a> ·
+  Swedish university Varbi feeds · rates: <a href="https://frankfurter.dev" target="_blank" rel="noopener">ECB via Frankfurter</a><br>
+  Every opening links to its original posting. Always confirm details there before applying.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
