@@ -11,6 +11,7 @@ PhD Finder - local web app.  Run:  python app.py   then open http://localhost:87
 from __future__ import annotations
 
 import json
+import re
 import mimetypes
 import os
 import sys
@@ -34,11 +35,21 @@ def jobs_json() -> list[dict]:
     con = scraper.db()
     rows = [dict(r) for r in con.execute("SELECT * FROM jobs WHERE ai_score >= ? ORDER BY COALESCE(deadline,'9999') ASC", (scraper.MIN_AI_SCORE,))]
     con.close()
+    # the same job is often posted on several boards: keep one (prefer the copy with a deadline and the most text)
+    rows.sort(key=lambda r: (r["deadline"] is None, -len(r["description"] or "")))
+    seen, out = set(), []
     for r in rows:
+        key = (re.sub(r"[^a-z0-9]+", " ", (r["title"] or "").lower()).strip()[:90],
+               re.sub(r"[^a-z0-9]+", " ", (r["org"] or "").lower()).strip()[:25])
+        if key in seen:
+            continue
+        seen.add(key)
         r["supervisors"] = json.loads(r["supervisors"] or "[]")
         r["ai_tags"] = json.loads(r["ai_tags"] or "[]")
         r["core_ai"] = r["ai_score"] >= scraper.CORE_AI_SCORE
-    return rows
+        out.append(r)
+    out.sort(key=lambda r: r["deadline"] or "9999")
+    return out
 
 
 def status_json() -> dict:

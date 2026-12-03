@@ -38,14 +38,23 @@ The first full update takes about 25–35 minutes because the European Commissio
 | **Programmes & deadlines** | 31 yearly calls and scholarships: ELLIS, IMPRS-IS, CLS, ETH AI Center, EPFL EDIC, ISTA, US/Canada programmes, Mila, MSCA, WASP, DAAD, Inria, Italian National PhD in AI, FWO, Research Ireland, MBZUAI, KAUST, NUS/A*STAR, HKPFS, MEXT, GKS, KAIST, CSC, TIGP, Weizmann, Australian RTP and Auckland, plus a 12-month plan. |
 | **My tracker** | Star positions and track status (emailed professor → applied → interview → offer) with notes. |
 
-## Where the data comes from
+## Where the data comes from (15 live sources, checked daily)
 
 | Source | Covers |
 |---|---|
-| [jobs.ac.uk](https://www.jobs.ac.uk) | UK studentships (shows whether funding covers **international** students) |
-| [EURAXESS](https://euraxess.ec.europa.eu) (European Commission) | All of Europe: Germany, Switzerland, Denmark, Norway, Finland, France, Austria, Spain… |
+| [jobs.ac.uk](https://www.jobs.ac.uk) | UK studentships + international posts (shows whether funding covers **international** students) |
+| [EURAXESS](https://euraxess.ec.europa.eu) (European Commission) | All of Europe + some worldwide hosts |
 | [AcademicTransfer](https://www.academictransfer.com) | Every Dutch university, with the exact salary range |
 | Varbi feeds | KTH, Uppsala, Stockholm, Lund, Umeå, Luleå, Karlstad, Mid Sweden, Halmstad |
+| [Nature Careers](https://www.nature.com/naturecareers), [Science Careers](https://jobs.sciencecareers.org), [THE Unijobs](https://www.timeshighereducation.com/unijobs) | Worldwide: China, Hong Kong, Singapore, Middle East, Australia, Europe, Americas |
+| [Chronicle Jobs](https://jobs.chronicle.com), [Inside Higher Ed](https://careers.insidehighered.com) | USA (and US campuses abroad) |
+| ETH Zurich, EPFL | Switzerland |
+| NUS | Singapore |
+| University of Helsinki, Aalto University | Finland |
+| University of British Columbia | Canada |
+
+Sites that block automated reading (FindAPhD, AcademicPositions, ScholarshipDB, SEEK, AcademicJobs) are deliberately not used.
+The same job posted on several boards is shown once.
 
 The app only keeps PhD-level posts whose title or text is clearly about AI/ML. Fields are extracted automatically. If something isn't in the advert (for example the supervisor's name), the card says "not named" and never guesses. **Always confirm on the original posting before applying.**
 

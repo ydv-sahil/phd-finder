@@ -22,7 +22,11 @@ const COUNTRY_ALIASES = { UK: "United Kingdom", GB: "United Kingdom", England: "
 const normCountry = (c) => COUNTRY_ALIASES[c?.trim()] || (c || "").trim() || "Unknown";
 // posting country -> chances-model code
 const COUNTRY_CODE = { Germany: "DE", Netherlands: "NL", Switzerland: "CH", Sweden: "SE", Denmark: "DK", Norway: "NO", Finland: "FI",
-  "United Kingdom": "GB", France: "FR", Italy: "IT", Spain: "ES", Belgium: "BE", Ireland: "IE", Luxembourg: "LU", Austria: "ATU" };
+  "United Kingdom": "GB", France: "FR", Italy: "IT", Spain: "ES", Belgium: "BE", Ireland: "IE", Luxembourg: "LU", Austria: "ATU",
+  "United States": "US2", Canada: "CA", Australia: "AU", "New Zealand": "NZ", Singapore: "SG", "Hong Kong": "HK", Japan: "JP",
+  "South Korea": "KR", China: "CN", Taiwan: "TW", "United Arab Emirates": "AE", "Saudi Arabia": "SA", Israel: "IL" };
+// salaried PhD jobs at these (European) sources are normally open to any nationality
+const EU_EMPLOYMENT = new Set(["EURAXESS", "AcademicTransfer", "Varbi (Sweden)", "ETH Zurich Jobs", "EPFL Careers", "University of Helsinki", "Aalto University"]);
 const GRADE_HEAVY = new Set(["DE", "ATU", "CH", "NL", "SE", "DK", "NO", "FI", "BE", "LU", "FR", "EU"]);
 
 /* ---------------------------------------------------------------- money */
@@ -350,7 +354,7 @@ function deadlineBadge(j) {
 function intlBadge(j) {
   if (j.intl === "open") return `<span class="badge good" title="${esc(j.intl_note)}">✓ International funded</span>`;
   if (j.intl === "restricted") return `<span class="badge bad" title="${esc(j.intl_note)}">✗ Home/UK funding only</span>`;
-  if (j.source !== "jobs.ac.uk") return `<span class="badge grey" title="Salaried positions in continental Europe are normally open to any nationality">Open to all nationalities</span>`;
+  if (EU_EMPLOYMENT.has(j.source)) return `<span class="badge grey" title="Salaried positions in continental Europe are normally open to any nationality">Open to all nationalities</span>`;
   return `<span class="badge warn">Check international eligibility</span>`;
 }
 function payBlock(j) {

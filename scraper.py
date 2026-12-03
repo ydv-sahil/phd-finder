@@ -831,6 +831,11 @@ def refresh_all(euraxess_backfill: int = 700):
                 fn()
             except Exception as e:
                 log(f"{fn.__name__} failed: {e}")
+        try:  # worldwide boards and university portals (Asia, Americas, Middle East, Oceania, more Europe)
+            import global_sources
+            global_sources.collect_all()
+        except Exception as e:
+            log(f"global sources failed: {e}")
         try:
             collect_euraxess(euraxess_backfill)
         except Exception as e:
